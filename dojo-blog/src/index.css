@@ -1,0 +1,65 @@
+
+
+.create{
+margin-left: 500px;
+background-color: yellow;
+width: 350px ;
+padding: 34px;
+color: black;
+background-image: url(/public/natb.avif);
+}
+.navbar{
+  display: flex;
+  gap: 700px;
+  
+  
+}
+.oo{
+  padding: 14px 16px;
+  background-color: yellow;
+  border-radius: 10px;
+  border-color: red;
+  margin-left: 250px;
+}
+
+  .ko{
+color: gray;
+border-color: yellow;
+
+  }
+.ff{
+  color: yellow;
+}
+.ii{
+  border-left:4px solid black; 
+  
+}
+body{
+  background-image: url(/public/natb.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: red;
+  
+}
+.bb{
+  width: 25px;
+}
+.na{
+  font-style: oblique;
+  font-size: xx-large;
+  
+}
+.ll{
+  font-size: larger;
+  color: red;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.uu{
+  background-color: yellow;
+  padding: 14px 16px;
+  background-color: yellow;
+  border-radius: 10px;
+  border-color: red;
+  
+}
